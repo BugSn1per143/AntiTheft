@@ -1,0 +1,9 @@
+flask==3.0.3
+flask-socketio==5.3.6
+psutil==5.9.8
+pynput==1.7.6
+pywin32==306
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+winsdk==1.0.0b10
+sounddevice==0.4.6

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti-Theft - Setup</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="setup-page">
+  <div class="setup-card">
+    <div class="brand">
+      <img class="logo" src="{{ url_for('static', filename='img/logo.png') }}" alt="Anti-Theft logo">
+      <h1>Anti-<span>Theft</span></h1>
+    </div>
+    <p class="muted">Welcome! Set a secret PIN to disarm the alarm. Only you should
+      know this PIN - the siren cannot be stopped without it.</p>
+
+    <form id="setupForm">
+      <label>Create disarm PIN (4-10 digits)</label>
+      <input type="password" id="pin1" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="••••"
+        required>
+      <label>Confirm PIN</label>
+      <input type="password" id="pin2" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="••••"
+        required>
+      <div class="error" id="err"></div>
+      <button type="submit" class="btn btn-primary btn-block">Save &amp; Continue</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('setupForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const p1 = document.getElementById('pin1').value.trim();
+      const p2 = document.getElementById('pin2').value.trim();
+      const err = document.getElementById('err');
+      err.textContent = '';
+      if (!/^\d{4,10}$/.test(p1)) { err.textContent = 'PIN must be 4-10 digits.'; return; }
+      if (p1 !== p2) { err.textContent = 'PINs do not match.'; return; }
+      const res = await fetch('/api/setup_pin', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pin: p1 })
+      });
+      const data = await res.json();
+      if (data.ok) { window.location.href = '/'; }
+      else { err.textContent = data.error || 'Could not set PIN.'; }
+    });
+  </script>
+</body>
+
+</html>

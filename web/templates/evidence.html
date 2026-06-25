@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="{{ theme }}">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti-Theft - Evidence</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo.png') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img class="logo" src="{{ url_for('static', filename='img/logo.png') }}" alt="Anti-Theft logo">
+      <div class="brand-text">
+        <h1>Anti-<span>Theft</span></h1>
+        <p class="tagline">Intruder evidence</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <a class="icon-btn" href="/" title="Back to dashboard">← Dashboard</a>
+      <button class="icon-btn" id="themeToggle" title="Toggle theme">🌓</button>
+    </div>
+  </header>
+
+  <main class="evidence-wrap">
+    <section class="card evidence-head-card">
+      <div class="card-head">
+        <div>
+          <h2>🖼 Evidence</h2>
+          <p class="muted">Photos captured the moment someone tampered with your laptop -
+            with the time and which sensor tripped. They stay here (even after a reboot)
+            until you delete them.</p>
+        </div>
+        <span class="badge" id="evCount">0</span>
+      </div>
+      <div class="evidence-tools">
+        <input type="password" id="evPin" inputmode="numeric" maxlength="10" placeholder="PIN (to delete)">
+        <button class="btn btn-danger btn-sm" onclick="clearAll()">🗑 Delete all</button>
+      </div>
+      <div class="error" id="evErr"></div>
+    </section>
+
+    <div class="evidence-grid" id="evGrid"></div>
+
+    <div class="evidence-empty hidden" id="evEmpty">
+      <div class="empty-ico">🛡</div>
+      <h3>No evidence yet</h3>
+      <p class="muted">When the guardian is armed and someone tampers with the laptop,
+        their photo will appear here automatically.</p>
+    </div>
+  </main>
+
+  <!-- lightbox -->
+  <div class="lightbox hidden" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Evidence">
+  </div>
+
+  <script src="{{ url_for('static', filename='js/evidence.js') }}"></script>
+</body>
+
+</html>

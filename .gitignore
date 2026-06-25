@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller build output
+build/
+dist/
+*.spec.bak
+build_log.txt
+
+# Dev-only generated audio samples (from generate_siren_samples.py)
+siren_samples/
+
+# Local runtime data (never in the repo)
+.anti-theft/
+
+# Editor / OS / tooling
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
