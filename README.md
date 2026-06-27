@@ -11,6 +11,23 @@ and **survives a forced power-off**.
 
 ---
 
+## ⬇️ Download (ready-to-run)
+
+No Python, no install, just grab the single file and double-click it:
+
+### **➡️ [Download AntiTheft.exe (latest release)](https://github.com/BugSn1per143/AntiTheft/releases/latest)**
+
+1. Open the link, download **`AntiTheft.exe`** under *Assets*.
+2. Double-click it and the dashboard opens in your browser automatically.
+3. Create your PIN, *(optionally)* enroll your face, press **Turn ON Siren**, and step away.
+
+> The exe is **self-signed**, so on other PCs Windows SmartScreen may say "unknown
+> publisher", click **More info → Run anyway**. This is normal for a free, non-commercial
+> tool. (The `run.bat` in the source needs Python installed, so for everyday use prefer the
+> `.exe` above.)
+
+---
+
 ## 1. What it does (at a glance)
 
 | | |
