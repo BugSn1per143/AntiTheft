@@ -1,4 +1,4 @@
-# 🛡 Anti-Theft - Smart Laptop Guardian
+# Anti-Theft - Smart Laptop Guardian
 
 **A Windows anti-theft alarm for laptops, with a live web dashboard.**
 
@@ -11,11 +11,11 @@ and **survives a forced power-off**.
 
 ---
 
-## ⬇️ Download (ready-to-run)
+## Download (ready-to-run)
 
 No Python, no install, just grab the single file and double-click it:
 
-### **➡️ [Download AntiTheft.exe (latest release)](https://github.com/BugSn1per143/AntiTheft-Release/releases/latest)**
+### ** [Download AntiTheft.exe (latest release)](https://github.com/BugSn1per143/AntiTheft-Release/releases/latest)**
 
 1. Open the link, download **`AntiTheft.exe`** under *Assets*.
 2. Double-click it and the dashboard opens in your browser automatically.
@@ -32,13 +32,13 @@ No Python, no install, just grab the single file and double-click it:
 
 | | |
 | --- | --- |
-| 🔔 **Loud siren** | An oscillating two-tone alarm loops until the owner turns it off. |
-| 👁 **Face unlock** | Look at the camera and the siren stops automatically - no typing. |
-| 🔑 **PIN backup** | A secret PIN turns the siren off (stored only as a salted hash). |
-| 📸 **Evidence** | Snaps photos of whoever is at the laptop and saves them with time + reason. |
-| ♻️ **Power-off proof** | If a thief force-restarts the laptop, protection auto-resumes on boot. |
-| 📱 **Phone control** | Watch status and turn the siren off from your phone on the same Wi-Fi. |
-| 🖥 **Live dashboard** | A clean dark/aqua web dashboard with real-time status and an activity log. |
+| **Loud siren** | An oscillating two-tone alarm loops until the owner turns it off. |
+| **Face unlock** | Look at the camera and the siren stops automatically - no typing. |
+| **PIN backup** | A secret PIN turns the siren off (stored only as a salted hash). |
+| **Evidence** | Snaps photos of whoever is at the laptop and saves them with time + reason. |
+| **Power-off proof** | If a thief force-restarts the laptop, protection auto-resumes on boot. |
+| **Phone control** | Watch status and turn the siren off from your phone on the same Wi-Fi. |
+| **Live dashboard** | A clean dark/aqua web dashboard with real-time status and an activity log. |
 
 ---
 
